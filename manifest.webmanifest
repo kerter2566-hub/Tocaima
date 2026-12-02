@@ -1,0 +1,19 @@
+{
+  "name": "Tocaima Móvil",
+  "short_name": "Tocaima3D",
+  "description": "Juego 3D de exploración, conducción y atraco en el Parque Principal de Tocaima.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%230f172a'/%3E%3Ccircle cx='96' cy='96' r='56' fill='%232563eb'/%3E%3Ctext x='96' y='114' font-size='56' text-anchor='middle' fill='%23f8fafc' font-family='sans-serif' font-weight='bold'%3ET3D%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
